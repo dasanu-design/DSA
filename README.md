@@ -5,3 +5,4 @@ DATA STRUCTURES & ALGORITHMS IN C++ - Daily Coding Solution and problem Solving
 |---|---------|----------|-------|
 | 1 | Merge Sorted Array | [mergesortedarray.cpp](./mergesortedarray.cpp) | Arrays |
 | 2 | Valid Palindrome | [validpalindrome.cpp](./validpalindrome.cpp) | Strings |
+| 3 | happy number | .[happy.cpp](./happy.cpp). | number |
