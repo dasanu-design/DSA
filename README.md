@@ -1,1 +1,7 @@
 DATA STRUCTURES & ALGORITHMS IN C++ - Daily Coding Solution and problem Solving 
+## Solved Problems
+
+| # | Problem | Solution | Topic |
+|---|---------|----------|-------|
+| 1 | Merge Sorted Array | [mergesortedarray.cpp](./mergesortedarray.cpp) | Arrays |
+| 2 | Valid Palindrome | [validpalindrome.cpp](./validpalindrome.cpp) | Strings |
